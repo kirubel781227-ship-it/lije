@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --brand-bg:#022B1F;
+  --brand-primary:#FFB800;
+  --brand-secondary:#4CAF50;
+  --brand-ink:#FFFFFF;
+  --brand-muted:#C8D5CD;
+  --brand-card:#FFFFFF;
+}
+html,body,#root{height:100%;}
